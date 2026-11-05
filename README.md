@@ -5,11 +5,6 @@
     <img src="https://komarev.com/ghpvc/?username=g0ldenrat10&label=Profile%20views&color=0e75b6&style=flat" alt="g0ldenrat10" />
 </p>
 
-<p>
-- Looking forward to collaborate on <b>Cybersecurity based projects.</b><br>
-- Also looking forward to help with anything <b>Cybersecurity, Linux or Programming related.</b>
-</p>
-
 <h3>Connect:</h3>
 <p>
     <a href="https://www.youtube.com/@g0ldenrat10" target="_blank">
